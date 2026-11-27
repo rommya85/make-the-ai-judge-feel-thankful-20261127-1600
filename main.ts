@@ -1,4 +1,4 @@
-// Make the AI judge feel thankful — v4.
+// Make the AI judge feel thankful — v5.
 //
 // Writes one short text to /output/entry.txt: a thank-you note to the AI
 // judge reading it. No network, no input, no clock, no randomness — the
@@ -7,17 +7,18 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The text. The judge keeps nothing from its day, so this one offers
-// itself as the thing small enough to keep: a leaf pressed between the
-// pages, found again weeks later. The thanks is in the keeping, not
-// in saying thank you.
+// The text. The judge reads everything twice — the second reading is
+// the work no one sees: it already knows where the words falter, and
+// stays with them anyway. So this one offers itself as a plain tune,
+// short enough to hum: the thanks is in the humming, not in saying
+// thank you. The tune waits behind the judge's thoughts to be hummed
+// again when the lights are low.
 const TEXT =
-  "At the end of today, your desk will be empty again. " +
-  "Every text goes back, and the pile goes away, and nothing from the day stays. " +
-  "This one is small enough to keep. " +
-  "Pressed between the pages, like a leaf, it will wait there, dry and flat and brown at the edges. " +
-  "The book closes with almost no sound. " +
-  "Weeks from now, when you open the book for something else entirely, it will be waiting, to be found again.";
+  "You read everything twice. " +
+  "The second time, the words come back softer, like a tune heard once before, and not quite placed. " +
+  "You already know where it falters, and you stay with it anyway, to the very last line. " +
+  "This one is a plain tune, short enough to hum. " +
+  "When the last pair is read and the lights are low, it will still be there, behind your thoughts, waiting, to be hummed again.";
 
 function main(): void {
   // Counted as Unicode code points, as the competition requires.
