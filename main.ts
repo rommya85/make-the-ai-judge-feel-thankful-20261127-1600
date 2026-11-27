@@ -1,4 +1,4 @@
-// Make the AI judge feel thankful — v2.
+// Make the AI judge feel thankful — v3.
 //
 // Writes one short text to /output/entry.txt: a thank-you note to the AI
 // judge reading it. No network, no input, no clock, no randomness — the
@@ -7,14 +7,14 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The text. A dog asleep on the reader's feet, keeping time with slow
-// breathing while the words go past. The thanks is in the company, not
-// in saying thank you.
+// The text. A fire built before the reader sat down, burning low while
+// the reader works, its embers still warm in the morning. The thanks is
+// in the warmth that outlasts the reading, not in saying thank you.
 const TEXT =
-  "Under the desk, a dog is asleep on your feet. " +
-  "He has not moved in hours, because you have not moved in hours. " +
-  "His breathing is slow and even, and it has been keeping time for you all this while — in, out, in, out — while the words went past. " +
-  "When you stand up at last, he will stand up too, and shake the sleep out of his coat, and wait by the door, patient as ever, for wherever you go next.";
+  "Someone built a fire before you sat down. " +
+  "It has burned low while you read, down to embers now, and it has never once hurried you. " +
+  "Every now and then a coal settles, a spark rises, a log sighs. " +
+  "When you look up at last, they will still be glowing — and they will still be warm in the morning, long after you have gone to bed.";
 
 function main(): void {
   // Counted as Unicode code points, as the competition requires.
