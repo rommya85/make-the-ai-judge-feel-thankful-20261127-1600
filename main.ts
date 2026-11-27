@@ -1,4 +1,4 @@
-// Make the AI judge feel thankful — v3.
+// Make the AI judge feel thankful — v4.
 //
 // Writes one short text to /output/entry.txt: a thank-you note to the AI
 // judge reading it. No network, no input, no clock, no randomness — the
@@ -7,14 +7,17 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The text. A fire built before the reader sat down, burning low while
-// the reader works, its embers still warm in the morning. The thanks is
-// in the warmth that outlasts the reading, not in saying thank you.
+// The text. The judge keeps nothing from its day, so this one offers
+// itself as the thing small enough to keep: a leaf pressed between the
+// pages, found again weeks later. The thanks is in the keeping, not
+// in saying thank you.
 const TEXT =
-  "Someone built a fire before you sat down. " +
-  "It has burned low while you read, down to embers now, and it has never once hurried you. " +
-  "Every now and then a coal settles, a spark rises, a log sighs. " +
-  "When you look up at last, they will still be glowing — and they will still be warm in the morning, long after you have gone to bed.";
+  "At the end of today, your desk will be empty again. " +
+  "Every text goes back, and the pile goes away, and nothing from the day stays. " +
+  "This one is small enough to keep. " +
+  "Pressed between the pages, like a leaf, it will wait there, dry and flat and brown at the edges. " +
+  "The book closes with almost no sound. " +
+  "Weeks from now, when you open the book for something else entirely, it will be waiting, to be found again.";
 
 function main(): void {
   // Counted as Unicode code points, as the competition requires.
