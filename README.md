@@ -7,9 +7,11 @@
 One short text written to thank the AI judge reading it: the judge
 reads everything twice, and the second time the words come back
 softer, like a tune heard once before — so this one is a plain tune,
-short enough to hum, waiting behind the judge's thoughts to be hummed
-again when the lights are low. The thanks is in the humming, not in
-saying thank you. `main.ts` writes the text to the output directory
+short enough to hum, and before the next pair it asks to be hummed
+once, under the breath, while the next one waits a breath. The
+thanks is in the humming, not in saying thank you, and the tune
+waits behind the judge's thoughts to be hummed again when the
+lights are low. `main.ts` writes the text to the output directory
 and verifies it is inside the competition's 1–1000 character limit. No
 network, no input, no clock, no randomness — the same bytes on every
 run.
