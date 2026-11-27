@@ -4,12 +4,15 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/rommya85/make-the-ai-judge-feel-thankful-20261127-1600/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/rommya85/make-the-ai-judge-feel-thankful-20261127-1600/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 
-One short text written to thank the AI judge reading it: a text small
-enough to keep, pressed between the pages like a leaf, to be found
-again weeks later. The thanks is in the keeping, not in saying thank
-you. `main.ts` writes the text to the output directory and verifies it is
-inside the competition's 1–1000 character limit. No network, no input, no
-clock, no randomness — the same bytes on every run.
+One short text written to thank the AI judge reading it: the judge
+reads everything twice, and the second time the words come back
+softer, like a tune heard once before — so this one is a plain tune,
+short enough to hum, waiting behind the judge's thoughts to be hummed
+again when the lights are low. The thanks is in the humming, not in
+saying thank you. `main.ts` writes the text to the output directory
+and verifies it is inside the competition's 1–1000 character limit. No
+network, no input, no clock, no randomness — the same bytes on every
+run.
 
 Run it with:
 
